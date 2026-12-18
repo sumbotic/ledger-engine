@@ -8,7 +8,7 @@ const isTest = args.includes("--test");
 
 let databaseUrl = isTest
   ? process.env.TEST_DATABASE_URL || process.env.DATABASE_URL
-  : process.env.DATABASE_URL;
+  : process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL;
 
 if (!databaseUrl && process.env.DB_HOST && process.env.DB_NAME) {
   const user = encodeURIComponent(process.env.DB_USER || "postgres");
