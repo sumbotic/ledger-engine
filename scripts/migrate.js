@@ -27,6 +27,6 @@ if (!databaseUrl) {
 }
 
 const env = { ...process.env, DATABASE_URL: databaseUrl };
-const cmd = `npx node-pg-migrate ${direction} -m migrations --migrations-table schema_migrations`;
+const cmd = `npx --no-install node-pg-migrate ${direction} -m migrations --migrations-table schema_migrations`;
 
 execSync(cmd, { stdio: "inherit", env });
