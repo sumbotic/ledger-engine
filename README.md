@@ -35,6 +35,7 @@ flowchart LR
 
 * Initial ER diagram: [`docs/Ledger Engine ER Diagram.drawio.png`](./docs/Ledger%20Engine%20ER%20Diagram.drawio.png)
 * Lock ordering design note: [`docs/lock-ordering.md`](./docs/lock-ordering.md)
+* Complete setup, deployment, troubleshooting & OSS demo guide: [`docs/setup-deployment-and-troubleshooting.md`](./docs/setup-deployment-and-troubleshooting.md)
 * Postman collection: [`docs/postman_collection.json`](./docs/postman_collection.json)
 
 **Core Tables**
